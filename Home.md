@@ -1,1 +1,5 @@
-Welcome to the even-nba-pulse wiki!
+# Acknowledgements
+
+- Even Realities SDK & Even Hub
+- NBA live data endpoints
+- https://github.com/nickustinov/
